@@ -1,0 +1,35 @@
+<div class="bg-secondary-subtle m-3 mb-3 p-5 rounded-4">
+    <h1>Student Feedback Form, You may respond anonymously.</h1>
+</div>
+
+<form action="/submit-feedback" method="POST">
+
+    <br>
+    <label class="form-label" for="names" >Enter your name:</label>
+    <input class="mb-3 rounded-4 form-control" id="names" type="text" name="names" required>
+    <br>
+    <label class="form-label" for="email">Enter your email:</label>
+    <input class="mb-3 rounded-4 form-control" id="email" type="text" name="email" required>
+
+
+    <br>
+
+    <label class="form-label" for="comments">Comments:</label>
+    <textarea class="mb-3 rounded-3 form-control" id="comments" name="comments" required></textarea>
+
+    <br>
+
+    <label class="my-1 m-1 p-2">Are you a current student?</label>
+    <div class="form-check">
+        <input class="form-check-input" id="current-student" name="current-student" type="radio" value="yes">
+        <label class="btn btn-outline-primary form-check-label" for="current-student">Yes</label>
+    </div>
+
+    <div class="form-check">
+        <input class="form-check-input" id="not-student" name="current-student" type="radio" value="no">
+        <label class="btn btn-outline-primary form-check-label" for="not-student">No</label>
+    </div>
+
+    <br>
+    <input class="btn btn-outline-primary" type="submit" name="for-submit">
+</form>

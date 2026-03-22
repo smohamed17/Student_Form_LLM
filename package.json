@@ -1,0 +1,19 @@
+{
+  "name": "student-feedback",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "license": "ISC",
+  "author": "Said",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.46.0",
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "hbs": "^4.2.0"
+  }
+}

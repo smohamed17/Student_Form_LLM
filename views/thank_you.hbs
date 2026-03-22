@@ -1,0 +1,17 @@
+<h1>Thank you!</h1>
+
+<h2>Thank you for your feedback, here is the data we have collected. </h2>
+
+<h3> Name: {{ name }} </h3>
+<h3> Email: {{ email }} </h3>
+<h3> Comments: {{ comments }} </h3>
+<h3> Current Student: {{ currentStudent }} </h3>
+
+<h2>Departments to contact.</h2>
+<ul>
+    {{#each departmentList}}
+        <li>{{ this }}</li>
+    {{/each}}
+</ul>
+
+<p><a href="/">Back to the home page</a></p>
